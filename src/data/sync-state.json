@@ -652,6 +652,36 @@
     "2026-11-08-mcp-meta-field": {
       "sha": "2f1c12942d79f06f9963f2bc7f4a94489c9609be",
       "section": "mcp"
+    },
+    "2026-11-09-outlier-detection": {
+      "sha": "ed0948578ffaed0ecc4d9b20f169aef34945b7e4",
+      "section": "bigdata"
+    },
+    "2026-11-10-dijkstra": {
+      "sha": "8d60a9fee125dd232539bf4670c2b67253b666b7",
+      "section": "algo"
+    },
+    "2026-11-11-remote-mcp-deploy": {
+      "sha": "bd67e35ee2fe666bda215dd2afc92bbf900ee6db",
+      "section": "mcp"
+    },
+    "2026-11-12-memory-allocation-fragmentation": {
+      "sha": "9f3156a66c096897fb4e324727f862f28a9eaa23",
+      "section": "jeongcheogi",
+      "gapReported": true
+    },
+    "2026-11-13-npm-12-install-scripts-off-by-default": {
+      "sha": "c146a8e24330303c20165a2c4cf50be242832971",
+      "section": "security"
+    },
+    "2026-11-14-aaif-agent-skills-donation-ten-projects": {
+      "sha": "c7d17cbdfc0e14d9bd0ef74e8e26e6b59fea4f97",
+      "section": "mcp"
+    },
+    "2026-11-15-system-log-audit": {
+      "sha": "3989e53a90f202d2ceac294ed1fb504d446908f8",
+      "section": "boangisa",
+      "gapReported": true
     }
   }
 }
