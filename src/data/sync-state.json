@@ -667,8 +667,7 @@
     },
     "2026-11-12-memory-allocation-fragmentation": {
       "sha": "9f3156a66c096897fb4e324727f862f28a9eaa23",
-      "section": "jeongcheogi",
-      "gapReported": true
+      "section": "jeongcheogi"
     },
     "2026-11-13-npm-12-install-scripts-off-by-default": {
       "sha": "c146a8e24330303c20165a2c4cf50be242832971",
@@ -680,6 +679,35 @@
     },
     "2026-11-15-system-log-audit": {
       "sha": "3989e53a90f202d2ceac294ed1fb504d446908f8",
+      "section": "boangisa"
+    },
+    "2026-11-16-roc-curve-auc": {
+      "sha": "c51d9e3d9ea379b220a3d5d40490d9bc6e84e7b8",
+      "section": "bigdata"
+    },
+    "2026-11-17-two-pointers": {
+      "sha": "4727564685700c6e91c173530e84cce98db7352f",
+      "section": "algo"
+    },
+    "2026-11-18-mcp-server-icons": {
+      "sha": "dca5f88ec114e3686ae66619e44c65a7f00a41ad",
+      "section": "mcp"
+    },
+    "2026-11-19-routing-protocols": {
+      "sha": "487a4f06401324b81db7955d39a94f952f6955fa",
+      "section": "jeongcheogi",
+      "gapReported": true
+    },
+    "2026-11-20-outlook-ntlm-leak-cve-2026-124194": {
+      "sha": "e93e603f9b49cae6babb6511476ecabe5ec8cc16",
+      "section": "security"
+    },
+    "2026-11-21-pin-mcp-server-versions": {
+      "sha": "b52a3dc9a35b587505ff2bdcb4012eab9c1d9b7b",
+      "section": "mcp"
+    },
+    "2026-11-22-user-auth-otp": {
+      "sha": "dd90096964b8588c1f3f1df6e59aec8644775ab1",
       "section": "boangisa",
       "gapReported": true
     }
