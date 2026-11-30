@@ -708,8 +708,19 @@
     },
     "2026-11-22-user-auth-otp": {
       "sha": "dd90096964b8588c1f3f1df6e59aec8644775ab1",
-      "section": "boangisa",
-      "gapReported": true
+      "section": "boangisa"
+    },
+    "2026-11-23-logistic-regression-odds": {
+      "sha": "06fd9ce676d8f45f293481bdc4ce7da8279de122",
+      "section": "bigdata"
+    },
+    "2026-11-24-greedy-intro": {
+      "sha": "1922fa6b3d604abd80eacf768a53930d995ea002",
+      "section": "algo"
+    },
+    "2026-11-25-streamable-http-resumability": {
+      "sha": "43a12d11bf86d3a2ee528cc6a4bf45e16d1436a2",
+      "section": "mcp"
     }
   }
 }
