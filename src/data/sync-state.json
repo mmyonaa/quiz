@@ -721,6 +721,50 @@
     "2026-11-25-streamable-http-resumability": {
       "sha": "43a12d11bf86d3a2ee528cc6a4bf45e16d1436a2",
       "section": "mcp"
+    },
+    "2026-11-26-db-recovery": {
+      "sha": "d53f1abd3b47314076af87adb4ddc5ec65ee46af",
+      "section": "jeongcheogi",
+      "gapReported": true
+    },
+    "2026-11-27-drupal-installer-rce-cve-2026-132165": {
+      "sha": "1c366ea5f0a95a5c2b72183ce698ec3b310d9623",
+      "section": "security"
+    },
+    "2026-11-28-mcp-file-uploads-extension": {
+      "sha": "2773809fa41bab5e6beebf0b236651938dc0bf6d",
+      "section": "mcp"
+    },
+    "2026-11-29-hmac-message-auth": {
+      "sha": "18c11f1cfbb552023196fef4264e76bdb688b584",
+      "section": "boangisa",
+      "gapReported": true
+    },
+    "2026-11-30-analysis-task-topdown-bottomup": {
+      "sha": "04bb551f1259fa9df99d637636fa772033262188",
+      "section": "bigdata"
+    },
+    "2026-12-02-mcp-registry-publish": {
+      "sha": "b20f393200d096a9e713c302634bf358277bbfc7",
+      "section": "mcp"
+    },
+    "2026-12-03-secure-coding-guide": {
+      "sha": "a002618867850a222e7bd9f5e58d158e9385c2e0",
+      "section": "jeongcheogi",
+      "gapReported": true
+    },
+    "2026-12-04-java4shell-openjdk-base64-avx512": {
+      "sha": "effbe75bbf8f02e398563157de8c4bcb4a82d247",
+      "section": "security"
+    },
+    "2026-12-05-agent-framework-pypi-hijack-pth-stealer": {
+      "sha": "8494b5ef07da90d540d009e5d5bb36f960b0497c",
+      "section": "mcp"
+    },
+    "2026-12-06-port-scan-techniques": {
+      "sha": "9bd382789b521729c3bd34c1c097aa22ce4a7848",
+      "section": "boangisa",
+      "gapReported": true
     }
   }
 }
