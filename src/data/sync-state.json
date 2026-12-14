@@ -737,8 +737,7 @@
     },
     "2026-11-29-hmac-message-auth": {
       "sha": "18c11f1cfbb552023196fef4264e76bdb688b584",
-      "section": "boangisa",
-      "gapReported": true
+      "section": "boangisa"
     },
     "2026-11-30-analysis-task-topdown-bottomup": {
       "sha": "04bb551f1259fa9df99d637636fa772033262188",
@@ -763,7 +762,23 @@
     },
     "2026-12-06-port-scan-techniques": {
       "sha": "9bd382789b521729c3bd34c1c097aa22ce4a7848",
-      "section": "boangisa",
+      "section": "boangisa"
+    },
+    "2026-12-07-pca-dimension-reduction": {
+      "sha": "920c90471bf2579d45a945581e4428f8bc3f5332",
+      "section": "bigdata"
+    },
+    "2026-12-08-knapsack": {
+      "sha": "e03a44676bae34ec77069ed6a680a8bf1d568e80",
+      "section": "algo"
+    },
+    "2026-12-09-mcp-extensions-negotiation": {
+      "sha": "46579b8c7b01d1828d59b35a11cb19a58d8120f9",
+      "section": "mcp"
+    },
+    "2026-12-10-configuration-management": {
+      "sha": "b0744968ad214ec6ae40604e6435d28ff4544557",
+      "section": "jeongcheogi",
       "gapReported": true
     }
   }
